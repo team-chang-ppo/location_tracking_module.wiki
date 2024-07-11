@@ -6,7 +6,7 @@
 
 ### iOS
 * iOS Application
-  * [디자인](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
+  * [디자인](https://github.com/team-chang-ppo/location_tracking_module/wiki/iOS-%EB%94%94%EC%9E%90%EC%9D%B8)
   * [아키텍처](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
   * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
 * iOS Module
