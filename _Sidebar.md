@@ -10,6 +10,7 @@
   * [아키텍처](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
   * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
 * iOS Module
+  * [사용법](https://github.com/team-chang-ppo/location_tracking_module_ios)
   * [아키텍처](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
   * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
 ### BE
