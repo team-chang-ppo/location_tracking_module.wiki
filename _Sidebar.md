@@ -3,7 +3,7 @@
 * [사용 설명서](https://github.com/team-chang-ppo/location_tracking_module/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 * [프로젝트 구성도](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
 
-### FE
+### iOS
 * iOS Application
   * [디자인](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
   * [아키텍처](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
