@@ -21,4 +21,4 @@ Account 서비스는 API 서버와 Batch 서버로 구성되어 있으며, 사�
 
 아래는 Account 서비스의 아키텍처를 나타내며, 다양한 기능들이 어떻게 통합되어 제공되는지 보여줍니다.
 
-![image](https://github.com/user-attachments/assets/dc8c6d44-ea2b-48ba-bba9-52b8a8e06c31)
+![image](https://github.com/user-attachments/assets/b9fd24c3-1846-4cd5-b630-b3e72886362e)
