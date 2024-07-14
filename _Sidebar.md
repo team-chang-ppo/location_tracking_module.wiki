@@ -11,7 +11,7 @@
 * iOS Module
   * [사용법](https://github.com/team-chang-ppo/location_tracking_module_ios)
   * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/iOS-Module-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC%EC%A0%90)
-### BE
+### backend
 ### 
 * GateWay
   * [아키텍처](https://github.com/team-chang-ppo/location_tracking_module/wiki/Gateway-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#gateway-%EB%B6%80%EB%B6%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
