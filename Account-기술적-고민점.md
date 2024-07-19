@@ -28,7 +28,7 @@
 
 - 회원 탈퇴 : 회원 탈퇴 처리를 위해 ZeroPaging 기반의 QuerydslZeroPagingItemReader를 사용하여 항상 첫 페이지부터 데이터를 읽어와 처리했습니다. 이는 매일 실행되는 탈퇴 처리가 정확하게 이루어지도록 보장합니다.
 
-# Batch를 위한 Quartz 스케줄링 및 Spring Cloud Data Flow 모니터링
+# Batch를 위한 Quartz 및 Spring Cloud Data Flow
 현재 프로젝트에서는 사용자의 요청이 아닌, 서버 자체적으로 자동 결제가 필요한 상황이며, 집계 서버가 금액 정보를 수집하고 있습니다. 이러한 구조로 인해 자동 결제 과정에서 중복 결제가 발생할 가능성이 있었기 때문에, Batch Job의 성공 시 재시작이 되지 않는 기능을 이용하여 결제를 구현하였습니다.
 이로 인해 Batch Server는 계속 작동 상태를 유지하며, 재결제 요청이 있을 경우 결제 Batch Job을 실행하게 되었습니다. 이러한 구조 때문에 Jenkins와 같은 일반적인 Batch 스케줄링 도구를 사용할 수 없었고, K8S 환경이 아니기 때문에 SCDF의 스케줄링 기능도 사용할 수 없었습니다.
 
