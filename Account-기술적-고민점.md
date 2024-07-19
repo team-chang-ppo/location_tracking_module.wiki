@@ -8,7 +8,7 @@
 <p align="center"><img src = "https://github.com/user-attachments/assets/846a7e87-3c61-4097-99cc-00cb1b60625d" width="500" height="350"></p>
 
 # Meta 데이터베이스 분리
-프로젝트에서 Spring Batch를 활용하면서 발생한 Domain Data와 Meta Data의 혼합 문제를 해결하기 위해 Meta 데이터베이스를 분리했습니다. 이 분리로 데이터베이스 가독성과 관리가 용이해졌으며, 각 서버의 데이터베이스 커넥션 풀 크기를 유연하게 조정할 수 있게 되었습니다.
+프로젝트에서는 Spring Batch, Quartz 및 Spring Cloud Data Flow를 함께 사용하고 있습니다. 이로 인해 Domain Data 관련 테이블은 8개인 반면, Meta Data 관련 테이블은 39개에 달합니다. 따라서 Domain Data와 Meta Data의 혼합 문제를 해결하기 위해 Meta 데이터베이스를 분리했습니다. 이 분리로 데이터베이스 가독성과 관리가 용이해졌으며, 각 서버의 데이터베이스 커넥션 풀 크기를 유연하게 조정할 수 있게 되었습니다.
 
 # Batch에서 Update, Delete 페이징이 깨지는 문제 해결
 프로젝트에서는 위치추적모듈의 결제 처리를 위한 Batch 작업 중 데이터 페이징 문제가 발생했습니다. 데이터를 10개 단위로 처리할 때, 페이징이 깨져 다음 데이터 처리가 올바르게 이루어지지 않는 현상이 발생했습니다. 이 문제를 해결하기 위해 다양한 ItemReader를 고려해보았습니다.
