@@ -1,4 +1,5 @@
 ### LocationTracingModule 소개
+* [사용 설명서](https://github.com/team-chang-ppo/location_tracking_module/wiki/%EC%82%AC%EC%9A%A9%EC%84%A4%EB%AA%85%EC%84%9C)
 * [프로젝트 소개](https://github.com/team-chang-ppo/location_tracking_module/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 * [프로젝트 구성도](https://github.com/team-chang-ppo/location_tracking_module/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%EB%8F%84)
 
