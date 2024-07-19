@@ -19,6 +19,6 @@
   * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/Account-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC%EC%A0%90)
 * Tracking
   * [아키텍처](https://github.com/team-chang-ppo/location_tracking_module/wiki/Tracking-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-  * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
+  * [기술적 고민점](https://github.com/team-chang-ppo/location_tracking_module/wiki/Tracking-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC%EC%A0%90)
   * [ERD](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
   * [API 명세서](https://github.com/team-chang-ppo/location_tracking_module/wiki/)
