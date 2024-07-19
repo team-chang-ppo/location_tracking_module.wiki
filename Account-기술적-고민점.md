@@ -36,13 +36,13 @@
 
 아래는 Spring Cloud Data Flow를 통한 Batch 모니터링 결과입니다.
 
-### 정기 결제 프로세스
+### 1. 정기 결제 프로세스
 <p align="center"><img src = "https://github.com/user-attachments/assets/6aa8febe-97fb-4355-889f-339aada784db" width="1000" height="230"></p>
 
-### 회원 탈퇴 프로세스
+### 2. 회원 탈퇴 프로세스
 <p align="center"><img src = "https://github.com/user-attachments/assets/25173130-2ce6-4fbb-baab-922653768da6" width="1000" height="230"></p>
 
-### 결제 프로세스
+### 3. 결제 프로세스
 <p align="center"><img src = "https://github.com/user-attachments/assets/465db6d3-a467-4863-b82c-1552ac7d0382" width="1000" height="130"></p>
 
 
